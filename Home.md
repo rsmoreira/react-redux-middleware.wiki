@@ -7,7 +7,7 @@ More Information
 
 Basic Structure
 
-
+![](https://github.com/rsmoreira/react-redux-middleware/blob/master/%23more_info/Middleware.png)
 
 MIDDLEWARE
 
