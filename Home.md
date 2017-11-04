@@ -2,6 +2,7 @@ This is a project created to understand some concepts of React Redux Middleware.
 
 After correctly installed and started, you will be able to make weather search for specific cities in Brazil. After a search is made, you will have as response the City, using Google Maps, the Temperature, Humidity and Pressure  for the next five days. 
 
+![](https://github.com/rsmoreira/react-redux-middleware/blob/master/%23more_info/search_weather_project_view.png)
 
 More Information
 
